@@ -1,0 +1,15 @@
+@media (max-width: 480px) {
+    input{
+        width: 100%; 
+        
+    }
+    
+    button{
+        width: 40%;
+    }
+    
+    input {
+        margin-bottom: 10px; 
+    }
+
+}
